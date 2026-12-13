@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; script-src 'sha256-4h/DVbZn/rdJEVbkLb8ZAwlzhVu2kdZe12sTQ07uUN8='; style-src 'sha256-q12WbLq9Q+ZrTI4YKqsFYt7nQSjKWXyyfjXK5dMZWzw='">
+<title>Fred M. — Engineer in beta</title>
+<meta name="description" content="Fred M., Computer Science master's student in London. Learning Python, Linux, cloud computing and networking.">
+<style>
+*{box-sizing:border-box}
+body{margin:auto;width:min(88%,1200px);background:#f8f8f4;color:#171817;font:16px Arial,sans-serif;--blue:#2249ea}
+a{color:inherit;text-decoration:none}
+a:hover,button:hover{color:var(--blue)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:5px}
+header,nav,footer,.links,.bar{display:flex;align-items:center;justify-content:space-between;gap:26px}
+header{padding:24px 0;border-bottom:1px solid #c9cac3;font-size:15px}
+.logo{font-size:27px;font-weight:800;letter-spacing:-2px}
+b,.arrow{color:var(--blue)}
+.hero,#about{display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:60px 0}
+small,button,.tag{font:12px monospace;letter-spacing:.05em;text-transform:uppercase}
+.dot{display:inline-block;border-radius:50%;background:var(--blue);width:9px;height:9px;margin-right:9px}
+h1{font-size:clamp(76px,11vw,154px);letter-spacing:-.09em;margin:24px 0;line-height:.91}
+p{font-size:clamp(18px,1.6vw,23px);line-height:1.45;letter-spacing:-.025em;max-width:41ch}
+.links{justify-content:flex-start;flex-wrap:wrap;margin-top:32px;font-size:15px}
+.primary{background:#181917;color:white;padding:16px 22px;border-radius:30px}
+.primary:hover{background:var(--blue);color:white}
+figure{margin:0;position:relative}
+svg{display:block;width:100%;color:var(--blue)}
+button{background:none;border:1px solid #b6b7af;padding:9px 14px;border-radius:20px;cursor:pointer}
+figcaption{text-align:center}
+h2{font-size:clamp(32px,4vw,54px);letter-spacing:-.065em;margin:0}
+.bar{padding:20px 0 24px;border-bottom:2px solid}
+.project{display:grid;grid-template-columns:5% 34% 1fr auto;gap:16px;align-items:center;padding:32px 0;border-bottom:1px solid #c9cac3}
+h3{overflow-wrap:anywhere;font-size:clamp(23px,2vw,30px);letter-spacing:-.045em;margin:0 0 7px}
+.tag,small{color:#50534f}
+.desc{line-height:1.5;max-width:42ch}
+.arrow{font-size:30px}
+#about{align-items:start;padding:84px 0}
+#about p{margin:0 0 20px}
+footer{flex-wrap:wrap;border-top:1px solid;padding:26px 0 40px;font-size:14px}
+@media(max-width:800px){
+nav,footer{gap:15px;font-size:14px}
+.hero,#about{grid-template-columns:1fr;gap:25px;padding:44px 0}
+h1{font-size:23vw}
+figure{width:min(100%,420px);margin:auto}
+.project{grid-template-columns:23px minmax(0,1fr) auto;gap:10px}
+.desc{grid-column:2}
+.arrow{grid-area:1/3}
+.tag{font-size:11px}
+}
+</style>
+<header id="top"><a class="logo" href="#top" aria-label="Fred M. home">fm<b>.</b></a>
+<nav><a href="#work">Python</a><a href="#about">About</a><a href="https://github.com/Martins-Fred">GitHub ↗</a></nav></header>
+<main>
+<section class="hero">
+<div><small><span class="dot"></span>London, UK · Computer Science</small>
+<h1>Fred M<b>.</b></h1>
+<p><strong>Engineer in beta.</strong><br>I’m learning to code in Python and exploring Linux, cloud computing and computer networks.</p>
+<div class="links"><a class="primary" href="#work">Python practice ↓</a><a href="https://www.linkedin.com/in/fred-m/">LinkedIn ↗</a></div></div>
+<figure hidden>
+<svg viewBox="-260 -190 520 380" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.1"></svg>
+<figcaption><button type="button">↻ Change shape</button></figcaption>
+</figure>
+</section>
+<section id="work">
+<div class="bar"><h2>Python practice</h2><small>01 — 03</small></div>
+<a class="project" href="https://github.com/Martins-Fred/automate-the-boring-stuff-book-lab"><small>01</small><div><h3>Automate the Boring Stuff with Python</h3><span class="tag">Al Sweigart · Book lab</span></div><span class="desc">I’m exploring automation through 24 short exercises, one per chapter.</span><span class="arrow">↗</span></a>
+<a class="project" href="https://github.com/Martins-Fred/learn-python-the-hard-way"><small>02</small><div><h3>Learn Python 3 the Hard Way</h3><span class="tag">Zed A. Shaw · Workbook</span></div><span class="desc">I try each prompt, then compare my code with a worked example.</span><span class="arrow">↗</span></a>
+<a class="project" href="https://github.com/Martins-Fred/freecodecamp-python"><small>03</small><div><h3>freeCodeCamp Python</h3><span class="tag">Python v9 · Course</span></div><span class="desc">I use workshops, labs and quizzes to practise writing and reading Python.</span><span class="arrow">↗</span></a>
+</section>
+<section id="about"><h2>About me<b>.</b></h2><div><p>From political science to computer science. After working in Trust &amp; Safety, I’m studying for a master’s in Computer Science at Queen Mary University of London.</p>
+<p>I use AI to explore solutions and debug code. My rule is simple. I want to be able to explain and test what I publish.</p>
+<a href="https://www.linkedin.com/in/fred-m/">Connect on LinkedIn <b>↗</b></a></div></section>
+<section class="hero" id="workflow" aria-labelledby="workflow-title"><h2 id="workflow-title">My AI workflow<b>.</b></h2><p>I’m developing an AI-native engineering workflow. I work alongside AI as an engineering colleague and take responsibility for understanding, testing and verifying what I publish.</p></section>
+</main>
+<footer><span>© 2026 Fred M. All rights reserved.</span><a href="https://github.com/Martins-Fred">GitHub ↗</a><a href="#top">Back to top ↑</a></footer>
+<script>
+// Draw a family of elliptical cross sections around a twisting ring.
+const svg=document.querySelector('svg');
+let shape=0;
+function draw(){
+  const {PI,cos,sin}=Math;
+  const curves=[];
+  for(let i=0;i<120;i++){
+    const t=i*PI/60, angle=t*(shape+2)/2+.6;
+    const x=148*cos(t),y=86*sin(t)+32*sin((shape+2)*t);
+    curves.push('<ellipse cx="'+x+'" cy="'+y+'" rx="88" ry="40" transform="rotate('+(angle*180/PI)+' '+x+' '+y+')"/>');
+  }
+  svg.innerHTML='<g transform="rotate(-16) scale(.94 .85)">'+curves.join('')+'</g>';
+}
+draw();
+document.querySelector('figure').hidden=false;
+document.querySelector('button').onclick=()=>{shape=(shape+1)%4;draw()};
+</script>
+</html>
