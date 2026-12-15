@@ -110,3 +110,23 @@ Page SHA-256 411b026094c23a871d9217ee9a4eec4874b1c7d5cb7fc66f45828edeb58b9bdb
 ```
 
 Live deployment, browser layout and CSP enforcement have not been independently verified for this revision.
+
+## About me correction · 15 December 2026
+
+Replaced only the approved About me biography. Verified the original files against their Git blob hashes, confirmed that reverting the biography reproduces the original HTML exactly, and ran the unchanged check.py using Python 3.13.5 on the proposed revision.
+
+```text
+PASS Internal link targets
+PASS Copyright notice
+PASS Six expected project links in order
+PASS HTTPS or internal links
+PASS No forms, external scripts or base tags
+PASS Restrictive default policy
+PASS One inline script
+PASS script hash matches policy
+PASS One inline style
+PASS style hash matches policy
+Page SHA-256 0aad4bc00bad23477c23c683174cc462fe38af649d0d310d680539f7ab3938b0
+```
+
+The six projects, visual design, JavaScript and CSP remain unchanged. Live deployment and browser appearance were not verified at the time of these checks.
