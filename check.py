@@ -15,12 +15,12 @@ check(all(f'id="{a}"' in page for a in re.findall('href="#([^"]+)"', page)), "In
 check("© 2026 Fred M. All rights reserved." in page, "Copyright notice")
 projects = re.findall('class="project" href="([^"]+)"', page)
 expected = [
-    "independent-computer-science_ICS",
-    "ml-music-midi-audio",
-    "ml-text-tokenization",
-    "ml-image-rgb-colours",
-    "martins-fred-cat-website",
-    "networking-from-zero",
+    "ICS/tree/main/uk-msc-curriculum",
+    "ml-labs/tree/main/music-midi-audio",
+    "ml-labs/tree/main/text-tokenization",
+    "ml-labs/tree/main/image-rgb-colours",
+    "portfolio/tree/main/my-cat-website",
+    "networking/tree/main/from-zero",
 ]
 check(projects == ["https://github.com/Martins-Fred/" + name for name in expected], "Six expected project links in order")
 check(all(url.startswith(("#", "https://")) for url in re.findall('href="([^"]*)"', page)), "HTTPS or internal links")
