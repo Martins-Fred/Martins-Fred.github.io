@@ -88,3 +88,25 @@ Five temporary copies were tested individually. The checker rejected all five ch
 - Relaxed default policy — `FAIL Restrictive default policy`
 
 These are local source checks. Browser enforcement and live hosting remain untested.
+
+## Portfolio alignment · 15 December 2026
+
+Updated the biography, current focus and six selected projects. GitHub repository metadata confirmed all six are public. The inline CSS, JavaScript and Content Security Policy were retained unchanged.
+
+Local source checks on the proposed revision (Python 3.13.5):
+
+```text
+PASS Internal link targets
+PASS Copyright notice
+PASS Six expected project links in order
+PASS HTTPS or internal links
+PASS No forms, external scripts or base tags
+PASS Restrictive default policy
+PASS One inline script
+PASS script hash matches policy
+PASS One inline style
+PASS style hash matches policy
+Page SHA-256 411b026094c23a871d9217ee9a4eec4874b1c7d5cb7fc66f45828edeb58b9bdb
+```
+
+Live deployment, browser layout and CSP enforcement have not been independently verified for this revision.

@@ -14,8 +14,15 @@ def check(condition, message):
 check(all(f'id="{a}"' in page for a in re.findall('href="#([^"]+)"', page)), "Internal link targets")
 check("© 2026 Fred M. All rights reserved." in page, "Copyright notice")
 projects = re.findall('class="project" href="([^"]+)"', page)
-expected = ["automate-the-boring-stuff-book-lab", "learn-python-the-hard-way", "freecodecamp-python"]
-check(projects == ["https://github.com/Martins-Fred/" + name for name in expected], "Three expected Python links in order")
+expected = [
+    "independent-computer-science_ICS",
+    "ml-music-midi-audio",
+    "ml-text-tokenization",
+    "ml-image-rgb-colours",
+    "martins-fred-cat-website",
+    "networking-from-zero",
+]
+check(projects == ["https://github.com/Martins-Fred/" + name for name in expected], "Six expected project links in order")
 check(all(url.startswith(("#", "https://")) for url in re.findall('href="([^"]*)"', page)), "HTTPS or internal links")
 check(not re.search(r'<form\b|<script[^>]+src=|<base\b', page, re.I), "No forms, external scripts or base tags")
 policy = re.search('http-equiv="Content-Security-Policy" content="([^"]+)"', page).group(1)
